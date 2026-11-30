@@ -1,171 +1,181 @@
 {
- "generated_utc": "2026-11-27T14:51:48.840525+00:00",
- "latest_session": "2026-11-27",
+ "generated_utc": "2026-11-30T15:03:37.156627+00:00",
+ "latest_session": "2026-11-30",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "AETHER",
+   "symbol": "BOSCHLTD",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "BEML",
+   "symbol": "MANKIND",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "J&KBANK",
+   "symbol": "PHOENIXLTD",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "LODHA",
+   "symbol": "FEDERALBNK",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "BANKINDIA",
+   "symbol": "GLAXO",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "GLAND",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "ITCHOTELS",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "MEESHO",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "BAJAJHLDNG",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "URBANCO",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "HAL",
+   "group": "candidate",
+   "latest": "2026-11-30"
+  },
+  {
+   "symbol": "UNITDSPR",
+   "group": "candidate",
+   "latest": "2026-11-30"
   },
   {
    "symbol": "OBEROIRLTY",
    "group": "candidate",
-   "latest": "2026-11-27"
-  },
-  {
-   "symbol": "ACE",
-   "group": "candidate",
-   "latest": "2026-11-27"
-  },
-  {
-   "symbol": "ABCAPITAL",
-   "group": "candidate",
-   "latest": "2026-11-27"
-  },
-  {
-   "symbol": "CDSL",
-   "group": "candidate",
-   "latest": "2026-11-27"
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "CUPID",
    "group": "candidate",
-   "latest": "2026-11-27"
-  },
-  {
-   "symbol": "PRESTIGE",
-   "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
    "symbol": "PTCIL",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "CUB",
+   "symbol": "ANTHEM",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "HCLTECH",
+   "symbol": "FORCEMOT",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "MCX",
+   "symbol": "LTTS",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "360ONE",
+   "symbol": "ABDL",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "WELSPUNLIV",
+   "symbol": "EICHERMOT",
    "group": "candidate",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "BEL",
+   "symbol": "SOBHA",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "POLICYBZR",
+   "symbol": "POWERGRID",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "ANGELONE",
+   "symbol": "DMART",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "HAL",
+   "symbol": "MAZDOCK",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "ACMESOLAR",
+   "symbol": "BALKRISIND",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "IGIL",
+   "symbol": "SBILIFE",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "URBANCO",
+   "symbol": "VMM",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "RBLBANK",
+   "symbol": "JSWCEMENT",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "BSE",
+   "symbol": "FORTIS",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   },
   {
-   "symbol": "RUBICON",
+   "symbol": "AUBANK",
    "group": "watch",
-   "latest": "2026-11-27"
+   "latest": "2026-11-30"
   }
  ],
  "skipped": []
