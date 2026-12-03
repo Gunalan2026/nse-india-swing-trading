@@ -1,146 +1,141 @@
 {
- "generated_utc": "2026-12-02T16:14:46.454965+00:00",
- "latest_session": "2026-12-02",
+ "generated_utc": "2026-12-03T16:27:05.629301+00:00",
+ "latest_session": "2026-12-03",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "AEGISVOPAK",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "GESHIP",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "AETHER",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "IGIL",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "ZENTEC",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "FORCEMOT",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "BAJAJHLDNG",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "BBOX",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "LODHA",
-   "group": "candidate",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "OBEROIRLTY",
-   "group": "candidate",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
    "symbol": "URBANCO",
    "group": "candidate",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
-   "symbol": "ABB",
+   "symbol": "AUROPHARMA",
    "group": "candidate",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "ACUTAAS",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "CYIENT",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "CIPLA",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "UNOMINDA",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "KIMS",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "PTCIL",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "KAJARIACER",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "NH",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "MAHABANK",
+   "group": "candidate",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "COHANCE",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "CIEINDIA",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "FORTIS",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "ENRIN",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "ABBOTINDIA",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "CHOICEIN",
+   "group": "watch",
+   "latest": "2026-12-03"
+  },
+  {
+   "symbol": "MEDANTA",
+   "group": "watch",
+   "latest": "2026-12-03"
   },
   {
    "symbol": "LALPATHLAB",
    "group": "watch",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
-   "symbol": "GRAPHITE",
+   "symbol": "ZENTEC",
    "group": "watch",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   },
   {
-   "symbol": "CUB",
+   "symbol": "DRREDDY",
    "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "HAL",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "ABCAPITAL",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "BOSCHLTD",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "CIPLA",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "EICHERMOT",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "HONASA",
-   "group": "watch",
-   "latest": "2026-12-02"
-  },
-  {
-   "symbol": "KALYANKJIL",
-   "group": "watch",
-   "latest": "2026-12-02"
+   "latest": "2026-12-03"
   }
  ],
  "skipped": []
