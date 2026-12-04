@@ -1,141 +1,171 @@
 {
- "generated_utc": "2026-12-03T16:27:05.629301+00:00",
- "latest_session": "2026-12-03",
+ "generated_utc": "2026-12-04T15:03:28.367917+00:00",
+ "latest_session": "2026-12-04",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "URBANCO",
+   "symbol": "RBLBANK",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "AUROPHARMA",
+   "symbol": "BALRAMCHIN",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "ACUTAAS",
+   "symbol": "FLUOROCHEM",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "CYIENT",
+   "symbol": "BAJAJHLDNG",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "STARHEALTH",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "INOXINDIA",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "CHOICEIN",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "AXISBANK",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "ZENTEC",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "ANURAS",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "GROWW",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "OBEROIRLTY",
+   "group": "candidate",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "PETRONET",
+   "group": "candidate",
+   "latest": "2026-12-04"
   },
   {
    "symbol": "CIPLA",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "UNOMINDA",
+   "symbol": "NEULANDLAB",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "KIMS",
+   "symbol": "AUROPHARMA",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "PTCIL",
+   "symbol": "MCX",
    "group": "candidate",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "FORCEMOT",
-   "group": "candidate",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "KAJARIACER",
-   "group": "candidate",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "NH",
-   "group": "candidate",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "MAHABANK",
-   "group": "candidate",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "COHANCE",
+   "symbol": "LICHSGFIN",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "CIEINDIA",
+   "symbol": "PNBHOUSING",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "FORTIS",
+   "symbol": "UNIONBANK",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "ENRIN",
+   "symbol": "BANKINDIA",
    "group": "watch",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "ABBOTINDIA",
-   "group": "watch",
-   "latest": "2026-12-03"
-  },
-  {
-   "symbol": "CHOICEIN",
-   "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "MEDANTA",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
    "symbol": "LALPATHLAB",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "ZENTEC",
+   "symbol": "BANKBARODA",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
   },
   {
-   "symbol": "DRREDDY",
+   "symbol": "HCLTECH",
    "group": "watch",
-   "latest": "2026-12-03"
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "CANBK",
+   "group": "watch",
+   "latest": "2026-12-04"
+  },
+  {
+   "symbol": "ABDL",
+   "group": "watch",
+   "latest": "2026-12-04"
   }
  ],
  "skipped": []
