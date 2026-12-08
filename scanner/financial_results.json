@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T13:52:23.792180+00:00",
+  "generated_utc": "2026-12-08T13:48:25.056385+00:00",
   "source": "Yahoo Finance via yfinance",
   "purpose": "Financial data collection prototype",
   "disclaimer": "Unofficial data. Not independently verified. Missing values are not zero. Do not use for investment decisions without checking official financial statements.",
@@ -21,7 +21,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 807750000000.0,
               "Reconciled Depreciation": 576880000000.0,
               "Reconciled Cost Of Revenue": 7868240000000.0,
-              "EBITDA": 2049060000000.0,
               "EBIT": 1472180000000.0,
               "Net Interest Income": -109710000000.0,
               "Interest Expense": 240560000000.0,
@@ -55,7 +54,6 @@
               "Rent And Landing Fees": 58030000000.0,
               "Gross Profit": 2703950000000.0,
               "Cost Of Revenue": 7868240000000.0,
-              "Total Revenue": 10572190000000.0,
               "Operating Revenue": 10572190000000.0
             }
           },
@@ -70,7 +68,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 696480000000.0,
               "Reconciled Depreciation": 531360000000.0,
               "Reconciled Cost Of Revenue": 7226870000000.0,
-              "EBITDA": 1812740000000.0,
               "EBIT": 1281380000000.0,
               "Net Interest Income": -100010000000.0,
               "Interest Expense": 221210000000.0,
@@ -104,7 +101,6 @@
               "Rent And Landing Fees": 26230000000.0,
               "Gross Profit": 2420060000000.0,
               "Cost Of Revenue": 7226870000000.0,
-              "Total Revenue": 9646930000000.0,
               "Operating Revenue": 9646930000000.0
             }
           },
@@ -119,7 +115,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 696210000000.0,
               "Reconciled Depreciation": 508320000000.0,
               "Reconciled Cost Of Revenue": 6745990000000.0,
-              "EBITDA": 1769440000000.0,
               "EBIT": 1261120000000.0,
               "Net Interest Income": -111900000000.0,
               "Interest Expense": 217720000000.0,
@@ -154,7 +149,6 @@
               "Rent And Landing Fees": 6010000000.0,
               "Gross Profit": 2264650000000.0,
               "Cost Of Revenue": 6745990000000.0,
-              "Total Revenue": 9010640000000.0,
               "Operating Revenue": 9010640000000.0
             }
           },
@@ -169,7 +163,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 662840000000.0,
               "Reconciled Depreciation": 403030000000.0,
               "Reconciled Cost Of Revenue": 6718980000000.0,
-              "EBITDA": 1533070000000.0,
               "EBIT": 1130040000000.0,
               "Net Interest Income": -78420000000.0,
               "Interest Expense": 189580000000.0,
@@ -204,7 +197,6 @@
               "Rent And Landing Fees": 7290000000.0,
               "Gross Profit": 2059370000000.0,
               "Cost Of Revenue": 6718980000000.0,
-              "Total Revenue": 8778350000000.0,
               "Operating Revenue": 8778350000000.0
             }
           }
@@ -221,7 +213,6 @@
               "Normalized EBITDA": 470940000000.0,
               "Net Income From Continuing Operation Net Minority Interest": 255480000000.0,
               "Reconciled Cost Of Revenue": 2409980000000.0,
-              "EBITDA": 470940000000.0,
               "EBIT": 470940000000.0,
               "Net Interest Income": -84810000000.0,
               "Interest Expense": 84810000000.0,
@@ -245,7 +236,6 @@
               "Other Operating Expenses": 408280000000.0,
               "Gross Profit": 896030000000.0,
               "Cost Of Revenue": 2409980000000.0,
-              "Total Revenue": 3306010000000.0,
               "Operating Revenue": 3306010000000.0
             }
           },
@@ -257,7 +247,6 @@
               "Normalized EBITDA": 389670000000.0,
               "Net Income From Continuing Operation Net Minority Interest": 209460000000.0,
               "Reconciled Cost Of Revenue": 2264640000000.0,
-              "EBITDA": 389670000000.0,
               "EBIT": 389670000000.0,
               "Net Interest Income": -83370000000.0,
               "Interest Expense": 83370000000.0,
@@ -281,7 +270,6 @@
               "Other Operating Expenses": 428700000000.0,
               "Gross Profit": 830040000000.0,
               "Cost Of Revenue": 2264640000000.0,
-              "Total Revenue": 3094680000000.0,
               "Operating Revenue": 3094680000000.0
             }
           },
@@ -293,7 +281,6 @@
               "Normalized EBITDA": 337800000000.0,
               "Net Income From Continuing Operation Net Minority Interest": 169710000000.0,
               "Reconciled Cost Of Revenue": 2158500000000.0,
-              "EBITDA": 337800000000.0,
               "EBIT": 337800000000.0,
               "Net Interest Income": -65850000000.0,
               "Interest Expense": 65850000000.0,
@@ -317,7 +304,6 @@
               "Other Operating Expenses": 411930000000.0,
               "Gross Profit": 782090000000.0,
               "Cost Of Revenue": 2158500000000.0,
-              "Total Revenue": 2940590000000.0,
               "Operating Revenue": 2940590000000.0
             }
           },
@@ -329,7 +315,6 @@
               "Normalized EBITDA": 363100000000.0,
               "Net Income From Continuing Operation Net Minority Interest": 186450000000.0,
               "Reconciled Cost Of Revenue": 1862500000000.0,
-              "EBITDA": 363100000000.0,
               "EBIT": 363100000000.0,
               "Net Interest Income": -66130000000.0,
               "Interest Expense": 66130000000.0,
@@ -353,7 +338,6 @@
               "Other Operating Expenses": 393470000000.0,
               "Gross Profit": 786550000000.0,
               "Cost Of Revenue": 1862500000000.0,
-              "Total Revenue": 2649050000000.0,
               "Operating Revenue": 2649050000000.0
             }
           }
@@ -1139,7 +1123,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 492100000000.0,
               "Reconciled Depreciation": 55600000000.0,
               "Reconciled Cost Of Revenue": 1466030000000.0,
-              "EBITDA": 722740000000.0,
               "EBIT": 667140000000.0,
               "Net Interest Income": 26270000000.0,
               "Interest Expense": 12270000000.0,
@@ -1173,7 +1156,6 @@
               "General And Administrative Expense": 174370000000.0,
               "Gross Profit": 1204180000000.0,
               "Cost Of Revenue": 1466030000000.0,
-              "Total Revenue": 2670210000000.0,
               "Operating Revenue": 2670210000000.0
             }
           },
@@ -1188,7 +1170,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 485530000000.0,
               "Reconciled Depreciation": 52420000000.0,
               "Reconciled Cost Of Revenue": 1456830000000.0,
-              "EBITDA": 713690000000.0,
               "EBIT": 661270000000.0,
               "Net Interest Income": 25000000000.0,
               "Interest Expense": 7960000000.0,
@@ -1222,7 +1203,6 @@
               "General And Administrative Expense": 140600000000.0,
               "Gross Profit": 1096410000000.0,
               "Cost Of Revenue": 1456830000000.0,
-              "Total Revenue": 2553240000000.0,
               "Operating Revenue": 2553240000000.0
             }
           },
@@ -1237,7 +1217,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 459080000000.0,
               "Reconciled Depreciation": 49850000000.0,
               "Reconciled Cost Of Revenue": 1328710000000.0,
-              "EBITDA": 677600000000.0,
               "EBIT": 627750000000.0,
               "Net Interest Income": 30030000000.0,
               "Interest Expense": 7780000000.0,
@@ -1270,7 +1249,6 @@
               "General And Administrative Expense": 180810000000.0,
               "Gross Profit": 1080220000000.0,
               "Cost Of Revenue": 1328710000000.0,
-              "Total Revenue": 2408930000000.0,
               "Operating Revenue": 2408930000000.0
             }
           },
@@ -1285,7 +1263,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 421470000000.0,
               "Reconciled Depreciation": 50220000000.0,
               "Reconciled Cost Of Revenue": 1197590000000.0,
-              "EBITDA": 627080000000.0,
               "EBIT": 576860000000.0,
               "Net Interest Income": 24690000000.0,
               "Interest Expense": 7790000000.0,
@@ -1318,7 +1295,6 @@
               "General And Administrative Expense": 235830000000.0,
               "Gross Profit": 1056990000000.0,
               "Cost Of Revenue": 1197590000000.0,
-              "Total Revenue": 2254580000000.0,
               "Operating Revenue": 2254580000000.0
             }
           }
@@ -1338,7 +1314,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 138840000000.0,
               "Reconciled Depreciation": 12620000000.0,
               "Reconciled Cost Of Revenue": 432420000000.0,
-              "EBITDA": 201520000000.0,
               "EBIT": 188900000000.0,
               "Net Interest Income": -2520000000.0,
               "Interest Expense": 2520000000.0,
@@ -1366,7 +1341,6 @@
               "Depreciation Income Statement": 12620000000.0,
               "Gross Profit": 299460000000.0,
               "Cost Of Revenue": 432420000000.0,
-              "Total Revenue": 731880000000.0,
               "Operating Revenue": 731880000000.0
             }
           },
@@ -1381,7 +1355,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 133490000000.0,
               "Reconciled Depreciation": 12390000000.0,
               "Reconciled Cost Of Revenue": 399110000000.0,
-              "EBITDA": 194560000000.0,
               "EBIT": 182170000000.0,
               "Net Interest Income": 4970000000.0,
               "Interest Expense": 2730000000.0,
@@ -1415,7 +1388,6 @@
               "General And Administrative Expense": 53950000000.0,
               "Gross Profit": 323640000000.0,
               "Cost Of Revenue": 399110000000.0,
-              "Total Revenue": 722750000000.0,
               "Operating Revenue": 722750000000.0
             }
           },
@@ -1430,7 +1402,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 137180000000.0,
               "Reconciled Depreciation": 14060000000.0,
               "Reconciled Cost Of Revenue": 415870000000.0,
-              "EBITDA": 200330000000.0,
               "EBIT": 186270000000.0,
               "Net Interest Income": -2650000000.0,
               "Interest Expense": 2650000000.0,
@@ -1458,7 +1429,6 @@
               "Depreciation Income Statement": 14060000000.0,
               "Gross Profit": 291110000000.0,
               "Cost Of Revenue": 415870000000.0,
-              "Total Revenue": 706980000000.0,
               "Operating Revenue": 706980000000.0
             }
           },
@@ -1473,7 +1443,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 106570000000.0,
               "Reconciled Depreciation": 13800000000.0,
               "Reconciled Cost Of Revenue": 366280000000.0,
-              "EBITDA": 159960000000.0,
               "EBIT": 146160000000.0,
               "Net Interest Income": 2700000000.0,
               "Interest Expense": 5380000000.0,
@@ -1507,7 +1476,6 @@
               "General And Administrative Expense": 44660000000.0,
               "Gross Profit": 304590000000.0,
               "Cost Of Revenue": 366280000000.0,
-              "Total Revenue": 670870000000.0,
               "Operating Revenue": 670870000000.0
             }
           }
@@ -2565,7 +2533,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 3313000000.0,
               "Reconciled Depreciation": 552000000.0,
               "Reconciled Cost Of Revenue": 14079000000.0,
-              "EBITDA": 5105000000.0,
               "EBIT": 4553000000.0,
               "Net Interest Income": 304000000.0,
               "Interest Expense": 47000000.0,
@@ -2602,7 +2569,6 @@
               "Salaries And Wages": 1145000000.0,
               "Gross Profit": 6079000000.0,
               "Cost Of Revenue": 14079000000.0,
-              "Total Revenue": 20158000000.0,
               "Operating Revenue": 20158000000.0
             }
           },
@@ -2617,7 +2583,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 3158000000.0,
               "Reconciled Depreciation": 569000000.0,
               "Reconciled Cost Of Revenue": 13405000000.0,
-              "EBITDA": 5065000000.0,
               "EBIT": 4496000000.0,
               "Net Interest Income": 296000000.0,
               "Interest Expense": 49000000.0,
@@ -2654,7 +2619,6 @@
               "Salaries And Wages": 1016000000.0,
               "Gross Profit": 5872000000.0,
               "Cost Of Revenue": 13405000000.0,
-              "Total Revenue": 19277000000.0,
               "Operating Revenue": 19277000000.0
             }
           },
@@ -2669,7 +2633,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 3167000000.0,
               "Reconciled Depreciation": 565000000.0,
               "Reconciled Cost Of Revenue": 12975000000.0,
-              "EBITDA": 4967000000.0,
               "EBIT": 4402000000.0,
               "Net Interest Income": 431000000.0,
               "Interest Expense": 56000000.0,
@@ -2706,7 +2669,6 @@
               "Salaries And Wages": 985000000.0,
               "Gross Profit": 5587000000.0,
               "Cost Of Revenue": 12975000000.0,
-              "Total Revenue": 18562000000.0,
               "Operating Revenue": 18562000000.0
             }
           },
@@ -2721,7 +2683,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 2981000000.0,
               "Reconciled Depreciation": 524000000.0,
               "Reconciled Cost Of Revenue": 12709000000.0,
-              "EBITDA": 4684000000.0,
               "EBIT": 4160000000.0,
               "Net Interest Income": 191000000.0,
               "Interest Expense": 35000000.0,
@@ -2760,7 +2721,6 @@
               "Salaries And Wages": 905000000.0,
               "Gross Profit": 5503000000.0,
               "Cost Of Revenue": 12709000000.0,
-              "Total Revenue": 18212000000.0,
               "Operating Revenue": 18212000000.0
             }
           }
@@ -2780,7 +2740,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 817000000.0,
               "Reconciled Depreciation": 142000000.0,
               "Reconciled Cost Of Revenue": 3547000000.0,
-              "EBITDA": 1168000000.0,
               "EBIT": 1168000000.0,
               "Net Interest Income": 54000000.0,
               "Interest Expense": 12000000.0,
@@ -2818,7 +2777,6 @@
               "Salaries And Wages": 296000000.0,
               "Gross Profit": 1598000000.0,
               "Cost Of Revenue": 3547000000.0,
-              "Total Revenue": 5145000000.0,
               "Operating Revenue": 5145000000.0
             }
           },
@@ -2833,7 +2791,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 819000000.0,
               "Reconciled Depreciation": 131000000.0,
               "Reconciled Cost Of Revenue": 3482000000.0,
-              "EBITDA": 1307000000.0,
               "EBIT": 1176000000.0,
               "Net Interest Income": 55000000.0,
               "Interest Expense": 13000000.0,
@@ -2869,7 +2826,6 @@
               "Salaries And Wages": 297000000.0,
               "Gross Profit": 1600000000.0,
               "Cost Of Revenue": 3482000000.0,
-              "Total Revenue": 5082000000.0,
               "Operating Revenue": 5082000000.0
             }
           },
@@ -2882,7 +2838,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 919000000.0,
               "Reconciled Depreciation": 154000000.0,
               "Reconciled Cost Of Revenue": 3485000000.0,
-              "EBITDA": 1334000000.0,
               "EBIT": 1180000000.0,
               "Net Interest Income": -12000000.0,
               "Interest Expense": 12000000.0,
@@ -2910,7 +2865,6 @@
               "Other Gand A": 244000000.0,
               "Gross Profit": 1555000000.0,
               "Cost Of Revenue": 3485000000.0,
-              "Total Revenue": 5040000000.0,
               "Operating Revenue": 5040000000.0
             }
           },
@@ -2925,7 +2879,6 @@
               "Net Income From Continuing Operation Net Minority Interest": 747000000.0,
               "Reconciled Depreciation": 130000000.0,
               "Reconciled Cost Of Revenue": 3660000000.0,
-              "EBITDA": 1176000000.0,
               "EBIT": 1046000000.0,
               "Net Interest Income": 56000000.0,
               "Interest Expense": 11000000.0,
@@ -2963,7 +2916,6 @@
               "Salaries And Wages": 299000000.0,
               "Gross Profit": 1439000000.0,
               "Cost Of Revenue": 3660000000.0,
-              "Total Revenue": 5099000000.0,
               "Operating Revenue": 5099000000.0
             }
           }
@@ -3570,6 +3522,7 @@
               "Current Liabilities": 5516000000.0,
               "Other Current Liabilities": 223000000.0,
               "Current Deferred Liabilities": 1248000000.0,
+              "Current Deferred Revenue": 1248000000.0,
               "Current Debt And Capital Lease Obligation": 333000000.0,
               "Current Capital Lease Obligation": 333000000.0,
               "Pensionand Other Post Retirement Benefit Plans Current": 999000000.0,
@@ -3661,6 +3614,7 @@
               "Current Liabilities": 5555000000.0,
               "Other Current Liabilities": 174000000.0,
               "Current Deferred Liabilities": 1235000000.0,
+              "Current Deferred Revenue": 1235000000.0,
               "Current Debt And Capital Lease Obligation": 332000000.0,
               "Current Capital Lease Obligation": 332000000.0,
               "Pensionand Other Post Retirement Benefit Plans Current": 935000000.0,
@@ -4195,7 +4149,6 @@
               "Other Gand A": 310095800000.0,
               "Insurance And Claims": 569949700000.0,
               "Salaries And Wages": 318594700000.0,
-              "Total Revenue": 2495617500000.0,
               "Operating Revenue": 2495617500000.0,
               "Occupancy And Equipment": 91055300000.0
             }
@@ -4232,7 +4185,6 @@
               "Other Gand A": 292757700000.0,
               "Insurance And Claims": 532867100000.0,
               "Salaries And Wages": 299251700000.0,
-              "Total Revenue": 2371508200000.0,
               "Operating Revenue": 2371508200000.0,
               "Occupancy And Equipment": 77733600000.0
             }
@@ -4273,7 +4225,6 @@
               "Other Gand A": 281020800000.0,
               "Insurance And Claims": 381965800000.0,
               "Salaries And Wages": 288776000000.0,
-              "Total Revenue": 1986934300000.0,
               "Operating Revenue": 1986934300000.0,
               "Occupancy And Equipment": 65131500000.0,
               "Other Non Interest Expense": 79169800000.0
@@ -4310,7 +4261,6 @@
               "Other Gand A": 200493000000.0,
               "Insurance And Claims": 0.0,
               "Salaries And Wages": 199726800000.0,
-              "Total Revenue": 1205375000000.0,
               "Operating Revenue": 1205375000000.0,
               "Occupancy And Equipment": 45069900000.0
             }
@@ -4347,7 +4297,6 @@
               "General And Administrative Expense": 369703800000.0,
               "Insurance And Claims": 280729200000.0,
               "Salaries And Wages": 88974600000.0,
-              "Total Revenue": 853464600000.0,
               "Operating Revenue": 853464600000.0,
               "Other Non Interest Expense": 212126200000.0
             }
@@ -4375,7 +4324,6 @@
               "General And Administrative Expense": 871615800000.0,
               "Insurance And Claims": -186075400000.0,
               "Salaries And Wages": 45991000000.0,
-              "Total Revenue": 953058900000.0,
               "Operating Revenue": 953058900000.0
             }
           }
@@ -5158,7 +5106,6 @@
               "Insurance And Claims": 322475727000.0,
               "Rent And Landing Fees": 24336823000.0,
               "Salaries And Wages": 252791429000.0,
-              "Total Revenue": 2234071181000.0,
               "Operating Revenue": 2234071181000.0,
               "Occupancy And Equipment": 46947554000.0,
               "Professional Expense And Contract Services Expense": 2649368000.0,
@@ -5198,7 +5145,6 @@
               "General And Administrative Expense": 500478020000.0,
               "Insurance And Claims": 241165358000.0,
               "Salaries And Wages": 236508575000.0,
-              "Total Revenue": 2047152637000.0,
               "Operating Revenue": 2047152637000.0,
               "Occupancy And Equipment": 38200665000.0,
               "Other Non Interest Expense": 658084121000.0
@@ -5240,7 +5186,6 @@
               "Insurance And Claims": 95126170000.0,
               "Rent And Landing Fees": 17054394000.0,
               "Salaries And Wages": 191865783000.0,
-              "Total Revenue": 1612101952000.0,
               "Operating Revenue": 1612101952000.0,
               "Occupancy And Equipment": 36171827000.0,
               "Professional Expense And Contract Services Expense": 1759687000.0,
@@ -5284,7 +5229,6 @@
               "Insurance And Claims": 68215530000.0,
               "Rent And Landing Fees": 15846567000.0,
               "Salaries And Wages": 152479092000.0,
-              "Total Revenue": 1355811552000.0,
               "Operating Revenue": 1355811552000.0,
               "Occupancy And Equipment": 34644161000.0,
               "Professional Expense And Contract Services Expense": 2020560000.0,
@@ -5322,7 +5266,6 @@
               "Selling General And Administration": 69193400000.0,
               "General And Administrative Expense": 69193400000.0,
               "Salaries And Wages": 69193400000.0,
-              "Total Revenue": 401531700000.0,
               "Operating Revenue": 401531700000.0,
               "Other Non Interest Expense": 92238600000.0
             }
@@ -5353,7 +5296,6 @@
               "Selling General And Administration": 69115700000.0,
               "General And Administrative Expense": 69115700000.0,
               "Salaries And Wages": 69115700000.0,
-              "Total Revenue": 383657400000.0,
               "Operating Revenue": 383657400000.0,
               "Other Non Interest Expense": 88498400000.0
             }
@@ -5385,7 +5327,6 @@
               "General And Administrative Expense": 62568200000.0,
               "Insurance And Claims": 268245100000.0,
               "Salaries And Wages": 62568200000.0,
-              "Total Revenue": 357423400000.0,
               "Operating Revenue": 357423400000.0,
               "Other Non Interest Expense": 84806400000.0
             }
@@ -5413,7 +5354,6 @@
               "General And Administrative Expense": 62433600000.0,
               "Insurance And Claims": 196151600000.0,
               "Salaries And Wages": 62433600000.0,
-              "Total Revenue": 352926000000.0,
               "Operating Revenue": 352926000000.0,
               "Other Non Interest Expense": 86486600000.0
             }
