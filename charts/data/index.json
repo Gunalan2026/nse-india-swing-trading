@@ -1,176 +1,171 @@
 {
- "generated_utc": "2026-12-07T15:01:03.587230+00:00",
- "latest_session": "2026-12-07",
+ "generated_utc": "2026-12-08T15:00:52.062435+00:00",
+ "latest_session": "2026-12-08",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "TECHM",
+   "symbol": "CPPLUS",
    "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "LTTS",
-   "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "HCLTECH",
    "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "GAIL",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "RBLBANK",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "CIPLA",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "BBOX",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "PRIVISCL",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "JYOTICNC",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "DRREDDY",
-   "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "ANTHEM",
    "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "BOSCHLTD",
+   "symbol": "DATAPATTNS",
    "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "BBOX",
+   "group": "candidate",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "BEML",
+   "group": "candidate",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "group": "candidate",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "TECHM",
+   "group": "candidate",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "CYIENT",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
    "symbol": "AETHER",
    "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "AEGISVOPAK",
+   "symbol": "WOCKPHARMA",
    "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "ACUTAAS",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "NEULANDLAB",
-   "group": "candidate",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "PERSISTENT",
-   "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
    "symbol": "BANKINDIA",
    "group": "candidate",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "TATAELXSI",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "symbol": "ATHERENERG",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "DOMS",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "symbol": "DRREDDY",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "GILLETTE",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "symbol": "IGIL",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "SAGILITY",
-   "group": "watch",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "PETRONET",
-   "group": "watch",
-   "latest": "2026-12-07"
-  },
-  {
-   "symbol": "RUBICON",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "symbol": "ANURAS",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
    "symbol": "OBEROIRLTY",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "SONACOMS",
-   "group": "watch",
-   "latest": "2026-12-07"
+   "symbol": "NYKAA",
+   "group": "candidate",
+   "latest": "2026-12-08"
   },
   {
-   "symbol": "COFORGE",
+   "symbol": "HSCL",
    "group": "watch",
-   "latest": "2026-12-07"
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "FORTIS",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "ZENSARTECH",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "STARHEALTH",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "ASAHIINDIA",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "JYOTICNC",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "MAHABANK",
+   "group": "watch",
+   "latest": "2026-12-08"
+  },
+  {
+   "symbol": "LT",
+   "group": "watch",
+   "latest": "2026-12-08"
   }
  ],
  "skipped": []
