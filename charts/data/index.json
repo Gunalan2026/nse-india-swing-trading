@@ -1,181 +1,116 @@
 {
- "generated_utc": "2026-12-09T15:37:23.902239+00:00",
- "latest_session": "2026-12-09",
+ "generated_utc": "2026-12-11T07:02:30.766555+00:00",
+ "latest_session": "2026-12-10",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "NYKAA",
+   "symbol": "CPPLUS",
    "group": "candidate",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "ZENTEC",
+   "symbol": "HAL",
    "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "PWL",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "ETERNAL",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "NAUKRI",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "MAHABANK",
-   "group": "candidate",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "ENGINERSIN",
    "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "HCLTECH",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "DATAPATTNS",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "CUPID",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "SANSERA",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "TECHM",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "STARHEALTH",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "ANTHEM",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "NAVINFLUOR",
-   "group": "candidate",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "KPRMILL",
    "group": "candidate",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "GESHIP",
+   "symbol": "ETERNAL",
    "group": "candidate",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "ASTERDM",
+   "symbol": "DATAPATTNS",
    "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "360ONE",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "MCX",
-   "group": "candidate",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "TATAELXSI",
-   "group": "watch",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "SCHNEIDER",
-   "group": "watch",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "WIPRO",
-   "group": "watch",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "MOTILALOFS",
-   "group": "watch",
-   "latest": "2026-12-09"
-  },
-  {
-   "symbol": "FLUOROCHEM",
-   "group": "watch",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
    "symbol": "ZYDUSLIFE",
-   "group": "watch",
-   "latest": "2026-12-09"
+   "group": "candidate",
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "CDSL",
+   "symbol": "GRAPHITE",
    "group": "watch",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "BBOX",
+   "symbol": "ZENTEC",
    "group": "watch",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "LALPATHLAB",
+   "symbol": "SYRMA",
    "group": "watch",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
   },
   {
-   "symbol": "POONAWALLA",
+   "symbol": "GAIL",
    "group": "watch",
-   "latest": "2026-12-09"
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "MARICO",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "AEGISVOPAK",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "GESHIP",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "GLENMARK",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "HCLTECH",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "CHOICEIN",
+   "group": "watch",
+   "latest": "2026-12-10"
   }
  ],
  "skipped": []
