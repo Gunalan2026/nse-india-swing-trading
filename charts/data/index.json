@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T07:02:30.766555+00:00",
+ "generated_utc": "2026-12-12T07:00:55.882734+00:00",
  "latest_session": "2026-12-10",
  "symbols": [
   {
@@ -28,6 +28,11 @@
    "latest": "2026-12-10"
   },
   {
+   "symbol": "RBLBANK",
+   "group": "candidate",
+   "latest": "2026-12-10"
+  },
+  {
    "symbol": "CPPLUS",
    "group": "candidate",
    "latest": "2026-12-10"
@@ -48,6 +53,11 @@
    "latest": "2026-12-10"
   },
   {
+   "symbol": "360ONE",
+   "group": "candidate",
+   "latest": "2026-12-10"
+  },
+  {
    "symbol": "ETERNAL",
    "group": "candidate",
    "latest": "2026-12-10"
@@ -63,6 +73,31 @@
    "latest": "2026-12-10"
   },
   {
+   "symbol": "NH",
+   "group": "candidate",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "EIHOTEL",
+   "group": "candidate",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "SAILIFE",
+   "group": "candidate",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "UBL",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "MPHASIS",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
    "symbol": "GRAPHITE",
    "group": "watch",
    "latest": "2026-12-10"
@@ -74,6 +109,11 @@
   },
   {
    "symbol": "SYRMA",
+   "group": "watch",
+   "latest": "2026-12-10"
+  },
+  {
+   "symbol": "BAJAJHLDNG",
    "group": "watch",
    "latest": "2026-12-10"
   },
@@ -93,22 +133,7 @@
    "latest": "2026-12-10"
   },
   {
-   "symbol": "GESHIP",
-   "group": "watch",
-   "latest": "2026-12-10"
-  },
-  {
-   "symbol": "GLENMARK",
-   "group": "watch",
-   "latest": "2026-12-10"
-  },
-  {
-   "symbol": "HCLTECH",
-   "group": "watch",
-   "latest": "2026-12-10"
-  },
-  {
-   "symbol": "CHOICEIN",
+   "symbol": "SIEMENS",
    "group": "watch",
    "latest": "2026-12-10"
   }
