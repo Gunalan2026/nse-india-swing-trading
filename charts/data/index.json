@@ -1,141 +1,166 @@
 {
- "generated_utc": "2026-12-12T07:00:55.882734+00:00",
- "latest_session": "2026-12-10",
+ "generated_utc": "2026-12-15T11:17:06.977610+00:00",
+ "latest_session": "2026-12-15",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "RBLBANK",
+   "symbol": "RKFORGE",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "CPPLUS",
+   "symbol": "CUPID",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "HAL",
+   "symbol": "ASTERDM",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "ENGINERSIN",
+   "symbol": "CHOICEIN",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "KPRMILL",
+   "symbol": "LT",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "360ONE",
+   "symbol": "GRANULES",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "ETERNAL",
+   "symbol": "SUNPHARMA",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "DATAPATTNS",
+   "symbol": "MEDANTA",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "ZYDUSLIFE",
+   "symbol": "GLENMARK",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "NH",
+   "symbol": "PPLPHARMA",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "EIHOTEL",
+   "symbol": "TECHM",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "TATACOMM",
+   "group": "candidate",
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "PRIVISCL",
+   "group": "candidate",
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "STARHEALTH",
+   "group": "candidate",
+   "latest": "2026-12-15"
   },
   {
    "symbol": "SAILIFE",
    "group": "candidate",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "UBL",
+   "symbol": "RUBICON",
+   "group": "candidate",
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "group": "candidate",
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "COROMANDEL",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
+  },
+  {
+   "symbol": "MINDACORP",
+   "group": "watch",
+   "latest": "2026-12-15"
   },
   {
    "symbol": "MPHASIS",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "GRAPHITE",
+   "symbol": "WELSPUNLIV",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "ZENTEC",
+   "symbol": "MOTHERSON",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "SYRMA",
+   "symbol": "ANANDRATHI",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "BAJAJHLDNG",
+   "symbol": "LALPATHLAB",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "GAIL",
+   "symbol": "SONACOMS",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "MARICO",
+   "symbol": "SANSERA",
    "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   },
   {
-   "symbol": "AEGISVOPAK",
+   "symbol": "NEULANDLAB",
    "group": "watch",
-   "latest": "2026-12-10"
-  },
-  {
-   "symbol": "SIEMENS",
-   "group": "watch",
-   "latest": "2026-12-10"
+   "latest": "2026-12-15"
   }
  ],
  "skipped": []
