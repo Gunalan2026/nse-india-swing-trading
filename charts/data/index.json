@@ -1,166 +1,136 @@
 {
- "generated_utc": "2026-12-16T22:09:13.550121+00:00",
- "latest_session": "2026-12-15",
+ "generated_utc": "2026-12-17T18:54:44.994190+00:00",
+ "latest_session": "2026-12-16",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "RKFORGE",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "CUPID",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "ASTERDM",
-   "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "CHOICEIN",
    "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "LT",
    "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "GRANULES",
+   "symbol": "TORNTPHARM",
    "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "SUNPHARMA",
+   "symbol": "DATAPATTNS",
    "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "MEDANTA",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "GLENMARK",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "PPLPHARMA",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "TATACOMM",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "PRIVISCL",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "TECHM",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "STARHEALTH",
-   "group": "candidate",
-   "latest": "2026-12-15"
-  },
-  {
-   "symbol": "SAILIFE",
-   "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
    "symbol": "RUBICON",
    "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "BHARATFORG",
+   "symbol": "SANSERA",
    "group": "candidate",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "COROMANDEL",
-   "group": "watch",
-   "latest": "2026-12-15"
+   "symbol": "GLENMARK",
+   "group": "candidate",
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "MINDACORP",
-   "group": "watch",
-   "latest": "2026-12-15"
+   "symbol": "CRAFTSMAN",
+   "group": "candidate",
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "WELSPUNLIV",
-   "group": "watch",
-   "latest": "2026-12-15"
+   "symbol": "SUNPHARMA",
+   "group": "candidate",
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "MPHASIS",
+   "symbol": "ASTERDM",
+   "group": "candidate",
+   "latest": "2026-12-16"
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "group": "candidate",
+   "latest": "2026-12-16"
+  },
+  {
+   "symbol": "BLS",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
+  },
+  {
+   "symbol": "SIEMENS",
+   "group": "watch",
+   "latest": "2026-12-16"
+  },
+  {
+   "symbol": "BELRISE",
+   "group": "watch",
+   "latest": "2026-12-16"
   },
   {
    "symbol": "MOTHERSON",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "ANANDRATHI",
+   "symbol": "MINDACORP",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "LALPATHLAB",
+   "symbol": "SHRIPISTON",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "SONACOMS",
+   "symbol": "BHEL",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "SANSERA",
+   "symbol": "HINDPETRO",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
   },
   {
-   "symbol": "NEULANDLAB",
+   "symbol": "PVRINOX",
    "group": "watch",
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
+  },
+  {
+   "symbol": "HDFCAMC",
+   "group": "watch",
+   "latest": "2026-12-16"
   }
  ],
  "skipped": []
