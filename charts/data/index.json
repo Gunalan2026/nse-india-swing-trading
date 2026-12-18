@@ -1,136 +1,111 @@
 {
- "generated_utc": "2026-12-17T18:54:44.994190+00:00",
- "latest_session": "2026-12-16",
+ "generated_utc": "2026-12-18T18:43:49.663638+00:00",
+ "latest_session": "2026-12-17",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "CHOICEIN",
+   "symbol": "INOXINDIA",
    "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "LT",
+   "symbol": "ABB",
    "group": "candidate",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "group": "candidate",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "DATAPATTNS",
-   "group": "candidate",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "RUBICON",
-   "group": "candidate",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "SANSERA",
-   "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "GLENMARK",
    "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "CRAFTSMAN",
+   "symbol": "ATHERENERG",
    "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "SUNPHARMA",
+   "symbol": "BHEL",
    "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "ASTERDM",
+   "symbol": "POONAWALLA",
    "group": "candidate",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "LAURUSLABS",
-   "group": "candidate",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "BLS",
+   "symbol": "LUPIN",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
+  },
+  {
+   "symbol": "HONASA",
+   "group": "watch",
+   "latest": "2026-12-17"
   },
   {
    "symbol": "SIEMENS",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "BELRISE",
+   "symbol": "ZYDUSLIFE",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "MOTHERSON",
+   "symbol": "ANANDRATHI",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "MINDACORP",
+   "symbol": "MOTILALOFS",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "SHRIPISTON",
+   "symbol": "DATAPATTNS",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "BHEL",
+   "symbol": "MANKIND",
    "group": "watch",
-   "latest": "2026-12-16"
-  },
-  {
-   "symbol": "HINDPETRO",
-   "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "symbol": "PVRINOX",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
-   "symbol": "HDFCAMC",
+   "symbol": "RUBICON",
    "group": "watch",
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   }
  ],
  "skipped": []
