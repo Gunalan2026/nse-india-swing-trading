@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-18T10:42:34.652941+00:00",
-  "source_generated_utc": "2026-12-17T17:59:50.744142+00:00",
+  "generated_utc": "2026-12-21T12:09:54.305007+00:00",
+  "source_generated_utc": "2026-12-18T17:47:56.548798+00:00",
   "company_count": 5,
   "methodology": "Annual financial statement comparison; provisional sector-aware scoring",
   "disclaimer": "Experimental analysis. Verify official NSE/BSE filings and audited statements. No profit guarantee or investment recommendation.",
@@ -13,14 +13,14 @@
         "cash_flow": "2026-03-31"
       },
       "metrics": {
-        "revenue": 10572190000000.0,
+        "revenue": 10756750000000.0,
         "net_profit": 807750000000.0,
         "total_debt": 3980000000000.0,
         "equity": 9040300000000.0,
         "total_assets": 21781400000000.0,
         "operating_cash_flow": 1921130000000.0,
         "free_cash_flow": 691970000000.0,
-        "revenue_growth_pct": 9.59,
+        "revenue_growth_pct": 9.75,
         "profit_growth_pct": 15.98,
         "debt_to_equity": 0.44,
         "return_on_equity_pct": 8.93
