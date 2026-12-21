@@ -1,111 +1,181 @@
 {
- "generated_utc": "2026-12-18T18:43:49.663638+00:00",
- "latest_session": "2026-12-17",
+ "generated_utc": "2026-12-21T22:00:06.280933+00:00",
+ "latest_session": "2026-12-18",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "INOXINDIA",
+   "symbol": "MEDANTA",
    "group": "candidate",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "ABB",
+   "symbol": "INDUSINDBK",
    "group": "candidate",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "GLENMARK",
+   "symbol": "AETHER",
    "group": "candidate",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "AEGISLOG",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "CGCL",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "NYKAA",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "GRAPHITE",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "BBOX",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "BSE",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "GRANULES",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "PARADEEP",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "CIPLA",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "HONASA",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "URBANCO",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "RBLBANK",
+   "group": "candidate",
+   "latest": "2026-12-18"
+  },
+  {
+   "symbol": "STARHEALTH",
+   "group": "candidate",
+   "latest": "2026-12-18"
   },
   {
    "symbol": "ATHERENERG",
    "group": "candidate",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "BHEL",
+   "symbol": "NAUKRI",
    "group": "candidate",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "POONAWALLA",
-   "group": "candidate",
-   "latest": "2026-12-17"
-  },
-  {
-   "symbol": "LUPIN",
+   "symbol": "ALKEM",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "HONASA",
+   "symbol": "CEMPRO",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "SIEMENS",
+   "symbol": "ASTERDM",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "ZYDUSLIFE",
+   "symbol": "ACE",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "ANANDRATHI",
+   "symbol": "360ONE",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "MOTILALOFS",
+   "symbol": "SHRIPISTON",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "DATAPATTNS",
+   "symbol": "DLF",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "MANKIND",
+   "symbol": "PTCIL",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "PVRINOX",
+   "symbol": "GROWW",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   },
   {
-   "symbol": "RUBICON",
+   "symbol": "GABRIEL",
    "group": "watch",
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
   }
  ],
  "skipped": []
