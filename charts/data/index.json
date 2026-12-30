@@ -1,91 +1,86 @@
 {
- "generated_utc": "2026-12-29T21:08:12.929972+00:00",
- "latest_session": "2026-12-28",
+ "generated_utc": "2026-12-30T20:39:14.076565+00:00",
+ "latest_session": "2026-12-29",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
-   "symbol": "EXIDEIND",
+   "symbol": "ENDURANCE",
    "group": "candidate",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "ENGINERSIN",
-   "group": "candidate",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "TENNIND",
-   "group": "watch",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "CYIENT",
-   "group": "watch",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "SONACOMS",
-   "group": "watch",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "UNOMINDA",
-   "group": "watch",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
    "symbol": "GLAXO",
    "group": "watch",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
-   "symbol": "RKFORGE",
+   "symbol": "UNOMINDA",
    "group": "watch",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "DIVISLAB",
+   "group": "watch",
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "group": "watch",
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "TATACAP",
+   "group": "watch",
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "KFINTECH",
+   "group": "watch",
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "ZENSARTECH",
+   "group": "watch",
+   "latest": "2026-12-29"
+  },
+  {
+   "symbol": "360ONE",
+   "group": "watch",
+   "latest": "2026-12-29"
   },
   {
    "symbol": "PHOENIXLTD",
    "group": "watch",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   },
   {
-   "symbol": "STARHEALTH",
+   "symbol": "EXIDEIND",
    "group": "watch",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "AEGISLOG",
-   "group": "watch",
-   "latest": "2026-12-28"
-  },
-  {
-   "symbol": "ACUTAAS",
-   "group": "watch",
-   "latest": "2026-12-28"
+   "latest": "2026-12-29"
   }
  ],
  "skipped": []
