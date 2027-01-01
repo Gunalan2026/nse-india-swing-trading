@@ -1,156 +1,96 @@
 {
- "generated_utc": "2026-12-31T20:52:14.086513+00:00",
- "latest_session": "2026-12-30",
+ "generated_utc": "2027-01-01T21:14:47.572496+00:00",
+ "latest_session": "2026-12-31",
  "symbols": [
   {
    "symbol": "RELIANCE",
    "group": "core",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "TCS",
    "group": "core",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "INFY",
    "group": "core",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "HDFCBANK",
    "group": "core",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "ICICIBANK",
    "group": "core",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "CPPLUS",
    "group": "candidate",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "SONACOMS",
+   "symbol": "EXIDEIND",
    "group": "candidate",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "GROWW",
+   "symbol": "IOC",
    "group": "candidate",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "SANSERA",
-   "group": "candidate",
-   "latest": "2026-12-30"
+   "symbol": "MRF",
+   "group": "watch",
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "PHOENIXLTD",
-   "group": "candidate",
-   "latest": "2026-12-30"
+   "symbol": "VIJAYA",
+   "group": "watch",
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "AETHER",
-   "group": "candidate",
-   "latest": "2026-12-30"
+   "symbol": "JYOTICNC",
+   "group": "watch",
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "CRAFTSMAN",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "MEDANTA",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "POLYMED",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "AEGISLOG",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "GLENMARK",
-   "group": "candidate",
-   "latest": "2026-12-30"
+   "symbol": "KIMS",
+   "group": "watch",
+   "latest": "2026-12-31"
   },
   {
    "symbol": "BIOCON",
-   "group": "candidate",
-   "latest": "2026-12-30"
+   "group": "watch",
+   "latest": "2026-12-31"
   },
   {
    "symbol": "SUNPHARMA",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "NEULANDLAB",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "ASTERDM",
-   "group": "candidate",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "FLUOROCHEM",
    "group": "watch",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "ANANDRATHI",
+   "symbol": "AEGISLOG",
    "group": "watch",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
-   "symbol": "NYKAA",
+   "symbol": "SONACOMS",
    "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "LENSKART",
-   "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "DIVISLAB",
-   "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "AUROPHARMA",
-   "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "GLAXO",
-   "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "group": "watch",
-   "latest": "2026-12-30"
-  },
-  {
-   "symbol": "GRASIM",
-   "group": "watch",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
   },
   {
    "symbol": "GABRIEL",
    "group": "watch",
-   "latest": "2026-12-30"
+   "latest": "2026-12-31"
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "group": "watch",
+   "latest": "2026-12-31"
   }
  ],
  "skipped": []
